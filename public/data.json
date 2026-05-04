@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1001,
+    "title": "Missing Order Confirmation Email",
+    "description": "Customer placed an order but didn't receive a confirmation email even though payment succeeded.",
+    "ticketNumber": "#1010",
+    "priority": "MEDIUM PRIORITY",
+    "status": "OPEN",
+    "customerName": "Isabella Garcia",
+    "date": "2024-01-24"
+  },
+  {
+    "id": 1002,
+    "title": "Payment Charged Twice",
+    "description": "Customer reports being charged twice for a single purchase.",
+    "ticketNumber": "#1011",
+    "priority": "HIGH PRIORITY",
+    "status": "IN-PROGRESS",
+    "customerName": "Liam Johnson",
+    "date": "2024-01-25"
+  },
+  {
+    "id": 1003,
+    "title": "Unable to Login",
+    "description": "User cannot log into their account despite correct credentials.",
+    "ticketNumber": "#1012",
+    "priority": "HIGH PRIORITY",
+    "status": "IN-PROGRESS",
+    "customerName": "Noah Smith",
+    "date": "2024-01-26"
+  },
+  {
+    "id": 1004,
+    "title": "Slow Website Performance",
+    "description": "Pages are taking too long to load during peak hours.",
+    "ticketNumber": "#1013",
+    "priority": "LOW PRIORITY",
+    "status": "OPEN",
+    "customerName": "Emma Brown",
+    "date": "2024-01-27"
+  },
+  {
+    "id": 1005,
+    "title": "Incorrect Product Delivered",
+    "description": "Customer received a different product than what was ordered.",
+    "ticketNumber": "#1014",
+    "priority": "HIGH PRIORITY",
+    "status": "IN-PROGRESS",
+    "customerName": "Olivia Davis",
+    "date": "2024-01-28"
+  },
+  {
+    "id": 1006,
+    "title": "Refund Not Processed",
+    "description": "Refund request approved but money not returned yet.",
+    "ticketNumber": "#1015",
+    "priority": "MEDIUM PRIORITY",
+    "status": "OPEN",
+    "customerName": "William Miller",
+    "date": "2024-01-29"
+  },
+  {
+    "id": 1007,
+    "title": "App Crashes on Launch",
+    "description": "Mobile app crashes immediately after opening.",
+    "ticketNumber": "#1016",
+    "priority": "HIGH PRIORITY",
+    "status": "IN-PROGRESS",
+    "customerName": "Sophia Wilson",
+    "date": "2024-01-30"
+  },
+  {
+    "id": 1008,
+    "title": "Discount Code Not Working",
+    "description": "Promo code shows invalid even though it's active.",
+    "ticketNumber": "#1017",
+    "priority": "MEDIUM PRIORITY",
+    "status": "OPEN",
+    "customerName": "James Moore",
+    "date": "2024-01-31"
+  },
+  {
+    "id": 1009,
+    "title": "Order Not Showing in History",
+    "description": "Customer cannot see their recent order in account history.",
+    "ticketNumber": "#1018",
+    "priority": "MEDIUM PRIORITY",
+    "status": "OPEN",
+    "customerName": "Ava Taylor",
+    "date": "2024-02-01"
+  },
+  {
+    "id": 1010,
+    "title": "Profile Update Failed",
+    "description": "User unable to update profile details.",
+    "ticketNumber": "#1019",
+    "priority": "LOW PRIORITY",
+    "status": "OPEN",
+    "customerName": "Benjamin Anderson",
+    "date": "2024-02-02"
+  },
+  {
+    "id": 1011,
+    "title": "Shipping Delay",
+    "description": "Order delivery delayed beyond expected date.",
+    "ticketNumber": "#1020",
+    "priority": "MEDIUM PRIORITY",
+    "status": "OPEN",
+    "customerName": "Mia Thomas",
+    "date": "2024-02-03"
+  },
+  {
+    "id": 1012,
+    "title": "Broken Product Received",
+    "description": "Item arrived damaged upon delivery.",
+    "ticketNumber": "#1021",
+    "priority": "HIGH PRIORITY",
+    "status": "IN-PROGRESS",
+    "customerName": "Lucas Jackson",
+    "date": "2024-02-04"
+  },
+  {
+    "id": 1013,
+    "title": "Notification Not Working",
+    "description": "User not receiving push notifications.",
+    "ticketNumber": "#1022",
+    "priority": "LOW PRIORITY",
+    "status": "OPEN",
+    "customerName": "Charlotte White",
+    "date": "2024-02-05"
+  },
+  {
+    "id": 1014,
+    "title": "Cart Items Disappearing",
+    "description": "Items added to cart disappear randomly.",
+    "ticketNumber": "#1023",
+    "priority": "HIGH PRIORITY",
+    "status": "IN-PROGRESS",
+    "customerName": "Henry Harris",
+    "date": "2024-02-06"
+  }
+]
