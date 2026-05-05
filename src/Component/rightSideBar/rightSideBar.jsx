@@ -1,9 +1,10 @@
 import React from 'react';
+ import { toast } from 'react-toastify';
 
-const rightSideBar = ({inProgress,setInProgress, resolved, setResolved}) => {
+const rightSideBar = ({removecards,setRemovecards,inProgress,setInProgress, resolved, setResolved}) => {
     return (
         <div>
-            <div className='h-150 overflow-auto'>
+            <div className='h-150 overflow-y-auto'>
             <h1 className='font-semibold text-2xl'>Task Status</h1>
             {
                 inProgress.length === 0?<h1 className=' text-gray-400 font-normal text-sm'>Select a ticket to add to Task Status</h1> :inProgress.map((task) => (
@@ -12,6 +13,8 @@ const rightSideBar = ({inProgress,setInProgress, resolved, setResolved}) => {
                     <div className='bg-[#02A53B] mt-5 rounded-lg' onClick={()=>{
                         setResolved([...resolved,task])
                         setInProgress(inProgress.filter(t => t.id !== task.id))
+                        setRemovecards([...removecards,task])
+                        toast.success('Task marked as completed!');
                     }}>
                         <h1 className='text-white font-semibold text-[16px] py-3 text-center'>Completed</h1>
                     </div>
@@ -19,7 +22,7 @@ const rightSideBar = ({inProgress,setInProgress, resolved, setResolved}) => {
             ))
             }
             </div>
-          <div className='h-150 mt-10 overflow-auto'>
+          <div className='h-150 overflow-y-auto mt-10'>
             <h1 className='font-semibold text-2xl'>Resolved Task</h1>
             {
                 resolved.length === 0?<h1 className=' text-gray-400 font-normal text-sm'>No Resolved Task yet</h1> :resolved.map((task) => (
