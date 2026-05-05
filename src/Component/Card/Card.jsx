@@ -1,12 +1,19 @@
-import React from 'react';
+import React, { useState } from 'react';
 import circle from '../../assets/Ellipse 22.png';
 import cal from '../../assets/Vector (1).png';
 
-const Card = ({ card }) => {
-  console.log(card);
+const Card = ({ card, inProgress, setInProgress }) => {
+  const [isClicked, setIsClicked] = useState(false);
     return (
         <div>
-            <div className="card bg-base-100  shadow-sm h-40">
+            <div className="card bg-base-100  shadow-sm h-40 " onClick={()=>{
+              if(isClicked===false){
+                setInProgress([...inProgress, card])
+                setIsClicked(true)
+              }else{
+                return
+              }
+              }}>
   <div className="card-body">
     <div className='flex justify-between items-center'>
     <h2 className="card-title">{card.title}</h2>
