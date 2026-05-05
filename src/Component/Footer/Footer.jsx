@@ -8,8 +8,8 @@ import  m from '../../assets/Frame 1171277691.png'
 
 const Footer = () => {
     return (
-        <div className='bg-black text-white h-[432px]'>
-            <div className='flex justify-between p-20'>
+        <div className="bg-black text-white h-auto md:h-[432px]">
+            <div className='sm:block md:flex justify-between p-20'>
             <div>
                 <h1 className='text-[24px] font-bold '>CS — Ticket System</h1>
                 <h1 className='text-[#A1A1AA]'>Lorem Ipsum is simply dummy text of the <br />printing and typesetting industry. Lorem Ipsum <br/>has been the industry's standard <br />dummy text ever since the 1500s, <br />when an unknown printer took a galley of type and <br /> scrambled it to make a type specimen book.</h1>

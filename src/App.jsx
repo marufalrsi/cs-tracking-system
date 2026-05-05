@@ -24,7 +24,7 @@ function App() {
        <div className='max-w-7xl m-auto'>
         <Navbar></Navbar>
         <Hero inProgress={inProgress} resolved={resolved} ></Hero>
-        <div className='grid grid-cols-4 gap-4'>
+        <div className='sm:block md:grid grid-cols-4 gap-4'>
           <div className="col-span-3">
             <Suspense fallback="Loading...">
               <Cards cardsData={cardsData} removecards={removecards}inProgress={inProgress} setInProgress={setInProgress} ></Cards>
